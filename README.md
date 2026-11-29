@@ -35,13 +35,17 @@ Download any file, then watch, listen and read it in one beautiful app.</p>
 
 Paste a link, a page or a playlist: videos, music, books, documents, archives. Grappin finds it, downloads it fast and never fills your phone.
 
+## Search everything
+
+One search for songs, videos, podcasts, radios, books and the news. Tap a result and it plays in seconds.
+
 ## Play everything
 
-Music, videos, photos, podcasts and books, all in one beautiful player, including what is already on your phone. Start playing in seconds, even before the download ends, sing along with synced lyrics, and turn your photos into a short film to share.
+Music, videos, photos, podcasts and books, all in one beautiful player, including what is already on your phone. Start playing in seconds, even before the download ends, sing along with synced lyrics, and turn your photos into a short film to share. Free audiobooks keep playing with the screen off, and books open instantly.
 
 ## Discover
 
-The top charts from around the world, live radio and free classic books, one tap from the home screen.
+The top charts from around the world, live radio from every country, free classics and the news, one tap from the home screen.
 
 <p align="center">
   <img src="assets/screens/music-dark.png" width="250" alt="Music">
