@@ -37,11 +37,15 @@ Paste a link, a page or a playlist: videos, music, books, documents, archives. G
 
 ## Search everything
 
-One search for songs, videos, podcasts, radios, books and the news. Tap a result and it plays in seconds.
+One search for songs, videos, podcasts, radios, books and the news, in the language you chose. Tap a result and it plays in seconds, tap a playlist to see its titles, and like playlists, albums and channels to find them again in one place.
 
 ## Play everything
 
-Music, videos, photos, podcasts and books, all in one beautiful player, including what is already on your phone. Start playing in seconds, even before the download ends, sing along with synced lyrics, and turn your photos into a short film to share. Free audiobooks keep playing with the screen off, and books open instantly.
+Music, videos, photos, podcasts and books, all in one beautiful player, including what is already on your phone. Start playing in seconds, even before the download ends, sing along with synced lyrics, and turn your photos into a short film to share. A full video player with gestures, chapters, skip intro, subtitles and a small window that follows you. Free audiobooks keep playing with the screen off, and books open instantly.
+
+## Swipe
+
+A vertical feed of videos, music and your own memories: swipe, like, keep, share. The next one is always ready, so nothing waits. Open a playlist or an album, play it from any title, and it carries on with the next one down. Close the app and pick up right where you stopped.
 
 ## Discover
 
